@@ -1,13 +1,4 @@
 {
-  "5ead558dc50032f84fbd@usd-high-impact": {
-    "uid": "5ead558dc50032f84fbd@usd-high-impact",
-    "country": "USD",
-    "title": "FOMC Meeting Minutes",
-    "start": "2026-10-07T18:00:00+00:00",
-    "forecast": "",
-    "previous": "",
-    "stamp": "20261004T110718Z"
-  },
   "46e35e09930605dfd62f@usd-high-impact": {
     "uid": "46e35e09930605dfd62f@usd-high-impact",
     "country": "USD",
@@ -241,5 +232,23 @@
     "forecast": "",
     "previous": "",
     "stamp": "20261115T124524Z"
+  },
+  "d28bee3cc7734880f7f9@usd-high-impact": {
+    "uid": "d28bee3cc7734880f7f9@usd-high-impact",
+    "country": "USD",
+    "title": "Core PCE Price Index m/m",
+    "start": "2026-11-25T13:30:00+00:00",
+    "forecast": "0.3%",
+    "previous": "0.3%",
+    "stamp": "20261122T132146Z"
+  },
+  "d1e299e84b142954e165@usd-high-impact": {
+    "uid": "d1e299e84b142954e165@usd-high-impact",
+    "country": "USD",
+    "title": "Prelim GDP q/q",
+    "start": "2026-11-25T13:30:00+00:00",
+    "forecast": "3.5%",
+    "previous": "3.4%",
+    "stamp": "20261122T132146Z"
   }
 }
