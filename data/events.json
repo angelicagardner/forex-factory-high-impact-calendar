@@ -1,40 +1,4 @@
 {
-  "a2069095c9f49aa1f334@usd-high-impact": {
-    "uid": "a2069095c9f49aa1f334@usd-high-impact",
-    "country": "USD",
-    "title": "Core PPI m/m",
-    "start": "2026-10-15T12:30:00+00:00",
-    "forecast": "0.3%",
-    "previous": "0.2%",
-    "stamp": "20261011T112455Z"
-  },
-  "f49f1db5cabfd44ec7c6@usd-high-impact": {
-    "uid": "f49f1db5cabfd44ec7c6@usd-high-impact",
-    "country": "USD",
-    "title": "Core Retail Sales m/m",
-    "start": "2026-10-15T12:30:00+00:00",
-    "forecast": "0.6%",
-    "previous": "1.4%",
-    "stamp": "20261013T124320Z"
-  },
-  "cb8be9f75ac57a7f5982@usd-high-impact": {
-    "uid": "cb8be9f75ac57a7f5982@usd-high-impact",
-    "country": "USD",
-    "title": "PPI m/m",
-    "start": "2026-10-15T12:30:00+00:00",
-    "forecast": "0.6%",
-    "previous": "0.4%",
-    "stamp": "20261013T124320Z"
-  },
-  "1706bca4135fcaeba18f@usd-high-impact": {
-    "uid": "1706bca4135fcaeba18f@usd-high-impact",
-    "country": "USD",
-    "title": "Retail Sales m/m",
-    "start": "2026-10-15T12:30:00+00:00",
-    "forecast": "0.3%",
-    "previous": "1.2%",
-    "stamp": "20261011T112455Z"
-  },
   "a87f0a3efca86e855da5@usd-high-impact": {
     "uid": "a87f0a3efca86e855da5@usd-high-impact",
     "country": "USD",
@@ -214,5 +178,32 @@
     "forecast": "3.5%",
     "previous": "3.4%",
     "stamp": "20261122T132146Z"
+  },
+  "7cb4c257b0160e28bff0@usd-high-impact": {
+    "uid": "7cb4c257b0160e28bff0@usd-high-impact",
+    "country": "USD",
+    "title": "Average Hourly Earnings m/m",
+    "start": "2026-12-04T13:30:00+00:00",
+    "forecast": "0.3%",
+    "previous": "0.4%",
+    "stamp": "20261129T141642Z"
+  },
+  "9a22578dd616961492cf@usd-high-impact": {
+    "uid": "9a22578dd616961492cf@usd-high-impact",
+    "country": "USD",
+    "title": "Non-Farm Employment Change",
+    "start": "2026-12-04T13:30:00+00:00",
+    "forecast": "92K",
+    "previous": "165K",
+    "stamp": "20261129T141642Z"
+  },
+  "b021a5e76fb680c2bd33@usd-high-impact": {
+    "uid": "b021a5e76fb680c2bd33@usd-high-impact",
+    "country": "USD",
+    "title": "Unemployment Rate",
+    "start": "2026-12-04T13:30:00+00:00",
+    "forecast": "4.1%",
+    "previous": "4.1%",
+    "stamp": "20261129T141642Z"
   }
 }

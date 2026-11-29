@@ -8,46 +8,6 @@ X-WR-CALDESC:High-impact USD economic events from the Forex Factory feed
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:a2069095c9f49aa1f334@usd-high-impact
-DTSTAMP:20261011T112455Z
-DTSTART:20261015T123000Z
-DTEND:20261015T124500Z
-SUMMARY:USD: Core PPI m/m
-DESCRIPTION:Forecast: 0.3%\nPrevious: 0.2%\nSource: Forex Factory\, https:/
- /www.forexfactory.com/calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f49f1db5cabfd44ec7c6@usd-high-impact
-DTSTAMP:20261013T124320Z
-DTSTART:20261015T123000Z
-DTEND:20261015T124500Z
-SUMMARY:USD: Core Retail Sales m/m
-DESCRIPTION:Forecast: 0.6%\nPrevious: 1.4%\nSource: Forex Factory\, https:/
- /www.forexfactory.com/calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cb8be9f75ac57a7f5982@usd-high-impact
-DTSTAMP:20261013T124320Z
-DTSTART:20261015T123000Z
-DTEND:20261015T124500Z
-SUMMARY:USD: PPI m/m
-DESCRIPTION:Forecast: 0.6%\nPrevious: 0.4%\nSource: Forex Factory\, https:/
- /www.forexfactory.com/calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1706bca4135fcaeba18f@usd-high-impact
-DTSTAMP:20261011T112455Z
-DTSTART:20261015T123000Z
-DTEND:20261015T124500Z
-SUMMARY:USD: Retail Sales m/m
-DESCRIPTION:Forecast: 0.3%\nPrevious: 1.2%\nSource: Forex Factory\, https:/
- /www.forexfactory.com/calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:a87f0a3efca86e855da5@usd-high-impact
 DTSTAMP:20261011T112455Z
 DTSTART:20261016T033000Z
@@ -238,6 +198,36 @@ DTSTART:20261125T133000Z
 DTEND:20261125T134500Z
 SUMMARY:USD: Prelim GDP q/q
 DESCRIPTION:Forecast: 3.5%\nPrevious: 3.4%\nSource: Forex Factory\, https:/
+ /www.forexfactory.com/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cb4c257b0160e28bff0@usd-high-impact
+DTSTAMP:20261129T141642Z
+DTSTART:20261204T133000Z
+DTEND:20261204T134500Z
+SUMMARY:USD: Average Hourly Earnings m/m
+DESCRIPTION:Forecast: 0.3%\nPrevious: 0.4%\nSource: Forex Factory\, https:/
+ /www.forexfactory.com/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a22578dd616961492cf@usd-high-impact
+DTSTAMP:20261129T141642Z
+DTSTART:20261204T133000Z
+DTEND:20261204T134500Z
+SUMMARY:USD: Non-Farm Employment Change
+DESCRIPTION:Forecast: 92K\nPrevious: 165K\nSource: Forex Factory\, https://
+ www.forexfactory.com/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b021a5e76fb680c2bd33@usd-high-impact
+DTSTAMP:20261129T141642Z
+DTSTART:20261204T133000Z
+DTEND:20261204T134500Z
+SUMMARY:USD: Unemployment Rate
+DESCRIPTION:Forecast: 4.1%\nPrevious: 4.1%\nSource: Forex Factory\, https:/
  /www.forexfactory.com/calendar
 TRANSP:TRANSPARENT
 END:VEVENT
