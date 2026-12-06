@@ -196,5 +196,77 @@
     "forecast": "4.1%",
     "previous": "4.1%",
     "stamp": "20261129T141642Z"
+  },
+  "af7d6eb6c255b682da66@usd-high-impact": {
+    "uid": "af7d6eb6c255b682da66@usd-high-impact",
+    "country": "USD",
+    "title": "FOMC Economic Projections",
+    "start": "2026-12-09T19:00:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261206T142554Z"
+  },
+  "505b38c619befa0a157e@usd-high-impact": {
+    "uid": "505b38c619befa0a157e@usd-high-impact",
+    "country": "USD",
+    "title": "FOMC Statement",
+    "start": "2026-12-09T19:00:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261206T142554Z"
+  },
+  "f145a7ab041cbf652a29@usd-high-impact": {
+    "uid": "f145a7ab041cbf652a29@usd-high-impact",
+    "country": "USD",
+    "title": "Federal Funds Rate",
+    "start": "2026-12-09T19:00:00+00:00",
+    "forecast": "4.25%",
+    "previous": "4.00%",
+    "stamp": "20261206T142554Z"
+  },
+  "f9b952f5d5ba76cb2dfb@usd-high-impact": {
+    "uid": "f9b952f5d5ba76cb2dfb@usd-high-impact",
+    "country": "USD",
+    "title": "FOMC Press Conference",
+    "start": "2026-12-09T19:30:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261206T142554Z"
+  },
+  "09f770216520bd874727@usd-high-impact": {
+    "uid": "09f770216520bd874727@usd-high-impact",
+    "country": "USD",
+    "title": "CPI m/m",
+    "start": "2026-12-10T13:30:00+00:00",
+    "forecast": "-0.1%",
+    "previous": "0.4%",
+    "stamp": "20261206T142554Z"
+  },
+  "cad6c27b6bbdb6d5eadf@usd-high-impact": {
+    "uid": "cad6c27b6bbdb6d5eadf@usd-high-impact",
+    "country": "USD",
+    "title": "CPI y/y",
+    "start": "2026-12-10T13:30:00+00:00",
+    "forecast": "3.7%",
+    "previous": "3.7%",
+    "stamp": "20261206T142554Z"
+  },
+  "e59694b446116b1759c9@usd-high-impact": {
+    "uid": "e59694b446116b1759c9@usd-high-impact",
+    "country": "USD",
+    "title": "Core CPI m/m",
+    "start": "2026-12-10T13:30:00+00:00",
+    "forecast": "0.2%",
+    "previous": "0.3%",
+    "stamp": "20261206T142554Z"
+  },
+  "62f63fda59a2982972d2@usd-high-impact": {
+    "uid": "62f63fda59a2982972d2@usd-high-impact",
+    "country": "USD",
+    "title": "Core CPI y/y",
+    "start": "2026-12-10T13:30:00+00:00",
+    "forecast": "2.9%",
+    "previous": "2.6%",
+    "stamp": "20261206T142554Z"
   }
 }
