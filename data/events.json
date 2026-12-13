@@ -1,22 +1,4 @@
 {
-  "e0bf3b287fc7cca7995d@usd-high-impact": {
-    "uid": "e0bf3b287fc7cca7995d@usd-high-impact",
-    "country": "USD",
-    "title": "Advance GDP q/q",
-    "start": "2026-10-29T12:30:00+00:00",
-    "forecast": "3.2%",
-    "previous": "1.5%",
-    "stamp": "20261025T094922Z"
-  },
-  "6d8ef5e268f7be415762@usd-high-impact": {
-    "uid": "6d8ef5e268f7be415762@usd-high-impact",
-    "country": "USD",
-    "title": "Core PCE Price Index m/m",
-    "start": "2026-10-29T12:30:00+00:00",
-    "forecast": "0.3%",
-    "previous": "0.2%",
-    "stamp": "20261025T094922Z"
-  },
   "777aa50ad3e8588d6f8d@usd-high-impact": {
     "uid": "777aa50ad3e8588d6f8d@usd-high-impact",
     "country": "USD",
@@ -241,5 +223,41 @@
     "forecast": "2.9%",
     "previous": "2.6%",
     "stamp": "20261206T142554Z"
+  },
+  "a09943d2b8028ef2ca89@usd-high-impact": {
+    "uid": "a09943d2b8028ef2ca89@usd-high-impact",
+    "country": "USD",
+    "title": "Core PPI m/m",
+    "start": "2026-12-15T13:30:00+00:00",
+    "forecast": "0.2%",
+    "previous": "0.3%",
+    "stamp": "20261213T195637Z"
+  },
+  "fec158047bbc6372b5c5@usd-high-impact": {
+    "uid": "fec158047bbc6372b5c5@usd-high-impact",
+    "country": "USD",
+    "title": "PPI m/m",
+    "start": "2026-12-15T13:30:00+00:00",
+    "forecast": "-0.2%",
+    "previous": "0.3%",
+    "stamp": "20261213T195637Z"
+  },
+  "86832611574ba8a6f189@usd-high-impact": {
+    "uid": "86832611574ba8a6f189@usd-high-impact",
+    "country": "USD",
+    "title": "Core Retail Sales m/m",
+    "start": "2026-12-16T13:30:00+00:00",
+    "forecast": "-0.1%",
+    "previous": "0.6%",
+    "stamp": "20261213T195637Z"
+  },
+  "97926548110c5dd7fda3@usd-high-impact": {
+    "uid": "97926548110c5dd7fda3@usd-high-impact",
+    "country": "USD",
+    "title": "Retail Sales m/m",
+    "start": "2026-12-16T13:30:00+00:00",
+    "forecast": "0.0%",
+    "previous": "0.2%",
+    "stamp": "20261213T195637Z"
   }
 }
