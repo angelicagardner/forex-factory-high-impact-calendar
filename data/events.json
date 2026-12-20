@@ -250,5 +250,23 @@
     "forecast": "0.0%",
     "previous": "0.2%",
     "stamp": "20261213T195637Z"
+  },
+  "abdd4e00b4bf616300bb@usd-high-impact": {
+    "uid": "abdd4e00b4bf616300bb@usd-high-impact",
+    "country": "USD",
+    "title": "Core PCE Price Index m/m",
+    "start": "2026-12-23T13:30:00+00:00",
+    "forecast": "0.2%",
+    "previous": "0.3%",
+    "stamp": "20261220T105109Z"
+  },
+  "c84af8c2cb7b9219d6c9@usd-high-impact": {
+    "uid": "c84af8c2cb7b9219d6c9@usd-high-impact",
+    "country": "USD",
+    "title": "Final GDP q/q",
+    "start": "2026-12-23T13:30:00+00:00",
+    "forecast": "4.3%",
+    "previous": "4.3%",
+    "stamp": "20261220T105109Z"
   }
 }

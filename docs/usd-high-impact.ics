@@ -282,4 +282,24 @@ DESCRIPTION:Forecast: 0.0%\nPrevious: 0.2%\nSource: Forex Factory\, https:/
  /www.forexfactory.com/calendar
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:abdd4e00b4bf616300bb@usd-high-impact
+DTSTAMP:20261220T105109Z
+DTSTART:20261223T133000Z
+DTEND:20261223T134500Z
+SUMMARY:USD: Core PCE Price Index m/m
+DESCRIPTION:Forecast: 0.2%\nPrevious: 0.3%\nSource: Forex Factory\, https:/
+ /www.forexfactory.com/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c84af8c2cb7b9219d6c9@usd-high-impact
+DTSTAMP:20261220T105109Z
+DTSTART:20261223T133000Z
+DTEND:20261223T134500Z
+SUMMARY:USD: Final GDP q/q
+DESCRIPTION:Forecast: 4.3%\nPrevious: 4.3%\nSource: Forex Factory\, https:/
+ /www.forexfactory.com/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
